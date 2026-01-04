@@ -1,0 +1,12 @@
+{
+  "name": "ticketwar",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "start": "node scripts/antrean.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "playwright": "^1.44.0"
+  }
+}
